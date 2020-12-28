@@ -2,11 +2,11 @@
 | --- | --- |
 | [hasValue (tab, val)](#hasvalue-tab-val)  | Check if table has value. |
 | [cropImage (imgpath, cropX, cropY, cropWidth, cropHeight)](#cropimage-imgpath-cropx-cropy-cropwidth-cropheight)  | Crop images. |
-| [addBlock (id, x, y, w, h, drawable, collidable, execOnInteract)](#addblock-id-x-y-w-h-drawable-collidable-execoninteract)  | Add object to the current level. |
-| [updateBlock (id, x, y, w, h, drawable, collidable, execOnInteract)](#updateblock-id-x-y-w-h-drawable-collidable-execoninteract)  | Modify object by ID. |
+| [addBlock (id, x, y, w, h, drawable, layer, collidable, execOnInteract)](#addblock-id-x-y-w-h-drawable-layer-collidable-execoninteract)  | Add object to the current level. |
+| [updateBlock (id, x, y, w, h, drawable, layer, collidable, execOnInteract)](#updateblock-id-x-y-w-h-drawable-layer-collidable-execoninteract)  | Modify object by ID. |
 | [moveBlock (id, goalx, goaly)](#moveblock-id-goalx-goaly)  | Move object by ID. |
 | [removeBlock (id)](#removeblock-id)  | Remove object by ID. |
-| [drawBlocks ()](#drawblocks-)  | Draw every object of the level. |
+| [drawBlocks (layer)](#drawblocks-layer)  | Draw every object of the level. |
 | [searchByID (id)](#searchbyid-id)  | Search level object by ID. |
 | [SetPlayerDefaultSettings ()](#setplayerdefaultsettings-)  | Set player settings to the default ones. |
 | [LoadLevel (lvl)](#loadlevel-lvl)  | Load levels from lua files. |
@@ -17,10 +17,10 @@
 ### cropImage (imgpath, cropX, cropY, cropWidth, cropHeight)
 *Crop images. I'm using this instead of Love2D quads.*
 
-### addBlock (id, x, y, w, h, drawable, collidable, execOnInteract)
+### addBlock (id, x, y, w, h, drawable, layer, collidable, execOnInteract)
 *Add object to the current level.*
 
-### updateBlock (id, x, y, w, h, drawable, collidable, execOnInteract)
+### updateBlock (id, x, y, w, h, drawable, layer, collidable, execOnInteract)
 *Modify object by ID.*
 
 ### moveBlock (id, goalx, goaly)
@@ -29,7 +29,7 @@
 ### removeBlock (id)
 *Remove object by ID.*
 
-### drawBlocks ()
+### drawBlocks (layer)
 *Draw every object of the level. Put this inside love.draw()*
 
 ### searchByID (id)
