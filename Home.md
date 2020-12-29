@@ -1,4 +1,4 @@
-Welcome to the wiki!
+Welcome to the wiki! You can find more useful informations at https://pggamer2.github.io/Love2D-RPG/ (Generated with [LDoc](https://github.com/lunarmodules/LDoc))
 
 You can download Love2D [here](https://love2d.org/).
 
